@@ -10,7 +10,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <!-- Removed polyfill.io due to security/performance concerns -->
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     
     <style>
@@ -50,7 +50,7 @@
             <div class="flex justify-between items-center h-16">
                 <div class="flex-shrink-0 font-bold text-xl tracking-tighter cursor-pointer hover:opacity-80 transition" onclick="window.scrollTo(0,0)">
                     <!-- REPLACE: Logo/Name -->
-                    <span class="text-blue-600">EasyMimic
+                    <span class="text-blue-600">EasyMimic</span>
                 </div>
                 <div class="hidden md:flex space-x-8">
                     <!-- REPLACE: Navigation Links -->
@@ -95,11 +95,11 @@
             
             <div class="flex justify-center gap-4 mb-12">
                 <!-- REPLACE: Links to Paper/Code -->
-                <a href="https://arxiv.org/pdf/2602.11464" target="_blank" class="flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-full hover:bg-gray-700 transition shadow-lg hover:shadow-xl hover:-translate-y-0.5 transform">
+                <a href="https://arxiv.org/pdf/2602.11464" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-full hover:bg-gray-700 transition shadow-lg hover:shadow-xl hover:-translate-y-0.5 transform">
                     <i class="fa-regular fa-file-pdf"></i>
                     <span>Paper</span>
                 </a>
-                <a href="#" class="flex items-center gap-2 bg-gray-800 text-white px-6 py-3 rounded-full hover:bg-gray-600 transition shadow-lg hover:shadow-xl hover:-translate-y-0.5 transform">
+                <a href="javascript:void(0)" class="flex items-center gap-2 bg-gray-800 text-white px-6 py-3 rounded-full hover:bg-gray-600 transition shadow-lg hover:shadow-xl hover:-translate-y-0.5 transform cursor-not-allowed opacity-80" onclick="alert('Code coming soon!')">
                     <i class="fa-brands fa-github"></i>
                     <span>Code</span>
                 </a>
